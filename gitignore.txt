@@ -1,0 +1,14 @@
+# Fichiers système Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Fichiers temporaires Microsoft Office (Word)
+~$*.docx
+~$*.doc
+
+# Fichiers temporaires et journaux généraux
+*.tmp
+*.temp
+*.bak
+*.log
